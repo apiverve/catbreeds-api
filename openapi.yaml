@@ -1,0 +1,143 @@
+openapi: 3.0.4
+info:
+  title: Cat Breeds
+  description: >-
+    Cat Breeds returns breed records by name or alternate name, or filtered by
+    country of origin, size, coat type and lower-allergen status. Every plan
+    gets the breed name, other names, origin, registry status, size, coat, wild
+    ancestry and parent breeds. Paid plans add weight and lifespan ranges,
+    temperament traits, 1-5 ratings for energy, grooming, shedding, voice and
+    affection, the lower-allergen flag and a short description. Covers 94
+    breeds.
+  termsOfService: https://apiverve.com/terms/
+  contact:
+    name: APIVerve Support
+    email: hello@apiverve.com
+    url: https://apiverve.com/contact
+  version: 1.0.0
+externalDocs:
+  description: Learn more about APIVerve
+  url: https://docs.apiverve.com?utm_source=openapi
+servers:
+  - url: https://api.apiverve.com/
+paths:
+  /v1/catbreeds:
+    get:
+      summary: Cat Breeds
+      description: >-
+        Get cat breeds by name, or filtered by origin, size, coat and
+        lower-allergen status: origin, size, lifespan, temperament and care
+        ratings
+      operationId: catbreeds
+      parameters:
+        - name: name
+          in: query
+          schema:
+            type: string
+          required: false
+          description: >-
+            Breed name, alternate name or partial name, e.g. maine coon, sphynx
+            or rex. Use name or at least one filter
+          example: maine coon
+        - name: origin
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Country of origin, e.g. Thailand, United Kingdom, USA
+          example: Thailand
+        - name: size
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Body size
+          example: large
+        - name: coat
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Coat type
+          example: curly
+        - name: hypoallergenic
+          in: query
+          schema:
+            type: boolean
+          required: false
+          description: >-
+            true for breeds commonly described as lower-allergen, false for the
+            rest
+          example: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    description: status
+                  error:
+                    type: string
+                    description: error
+                  data:
+                    type: object
+                    description: data
+              example:
+                status: ok
+                error: null
+                data:
+                  query: maine coon
+                  totalMatches: 1
+                  count: 1
+                  breeds:
+                    - name: Maine Coon
+                      alternateNames:
+                        - American longhair
+                      origin:
+                        - United States
+                      registryStatus: established
+                      size: large
+                      coat: long
+                      wildAncestors: []
+                      developedFrom: []
+                      weight:
+                        lowerLbs: 12
+                        upperLbs: 22
+                      lifeSpan:
+                        lowerYears: 10
+                        upperYears: 13
+                      traits:
+                        - gentle
+                        - friendly
+                        - playful
+                        - intelligent
+                        - sociable
+                      energyLevel: 3
+                      groomingNeeds: 3
+                      sheddingLevel: 4
+                      vocalLevel: 3
+                      affectionLevel: 4
+                      hypoallergenic: false
+                      description: >-
+                        One of the largest domestic breeds, with a shaggy
+                        water-resistant coat, tufted ears and a bushy tail,
+                        known as a sociable gentle giant.
+                      wikidataId: Q42659
+        '401':
+          description: Your request was not authorized, or your API Key was invalid
+        '404':
+          description: Requested resource was not found
+        '500':
+          description: A server error has occurred, try again later
+components:
+  securitySchemes:
+    api_key:
+      type: apiKey
+      name: x-api-key
+      in: header
+security:
+  - api_key: []
