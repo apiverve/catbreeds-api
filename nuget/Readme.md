@@ -61,6 +61,7 @@ class Program
 
         var queryOptions = new CatBreedsQueryOptions {
             Name = "maine coon",
+            Breed = "siamese",
             Origin = "Thailand",
             Size = "large",
             Coat = "curly",
@@ -129,6 +130,7 @@ public class Example
 
         var queryOptions = new CatBreedsQueryOptions {
             Name = "maine coon",
+            Breed = "siamese",
             Origin = "Thailand",
             Size = "large",
             Coat = "curly",
@@ -165,6 +167,7 @@ public class Example
 
         var queryOptions = new CatBreedsQueryOptions {
             Name = "maine coon",
+            Breed = "siamese",
             Origin = "Thailand",
             Size = "large",
             Coat = "curly",
@@ -206,6 +209,7 @@ public class Example
 
         var queryOptions = new CatBreedsQueryOptions {
             Name = "maine coon",
+            Breed = "siamese",
             Origin = "Thailand",
             Size = "large",
             Coat = "curly",
@@ -266,6 +270,7 @@ public class Example
 
         var queryOptions = new CatBreedsQueryOptions {
             Name = "maine coon",
+            Breed = "siamese",
             Origin = "Thailand",
             Size = "large",
             Coat = "curly",
@@ -311,6 +316,7 @@ apiClient.AddCustomHeader("X-Request-ID", Guid.NewGuid().ToString());
 
 var queryOptions = new CatBreedsQueryOptions {
     Name = "maine coon",
+    Breed = "siamese",
     Origin = "Thailand",
     Size = "large",
     Coat = "curly",
@@ -341,6 +347,7 @@ apiClient.SetLogger(message =>
 
 var queryOptions = new CatBreedsQueryOptions {
     Name = "maine coon",
+    Breed = "siamese",
     Origin = "Thailand",
     Size = "large",
     Coat = "curly",
@@ -363,6 +370,7 @@ apiClient.SetRetryDelay(1500);        // Wait 1.5 seconds between retries (defau
 
 var queryOptions = new CatBreedsQueryOptions {
     Name = "maine coon",
+    Breed = "siamese",
     Origin = "Thailand",
     Size = "large",
     Coat = "curly",
@@ -379,6 +387,7 @@ The API client implements `IDisposable` for proper resource cleanup:
 ```csharp
 var queryOptions = new CatBreedsQueryOptions {
     Name = "maine coon",
+    Breed = "siamese",
     Origin = "Thailand",
     Size = "large",
     Coat = "curly",
@@ -407,6 +416,7 @@ using (var apiClient = new CatBreedsAPIClient("[YOUR_API_KEY]"))
     "count": 1,
     "breeds": [
       {
+        "id": "cb_7arp4fmk",
         "name": "Maine Coon",
         "alternateNames": [
           "American longhair"
@@ -440,8 +450,7 @@ using (var apiClient = new CatBreedsAPIClient("[YOUR_API_KEY]"))
         "vocalLevel": 3,
         "affectionLevel": 4,
         "hypoallergenic": false,
-        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant.",
-        "wikidataId": "Q42659"
+        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant."
       }
     ]
   }

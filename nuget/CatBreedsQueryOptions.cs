@@ -17,6 +17,12 @@ namespace APIVerve.API.CatBreeds
         public string Name { get; set; }
 
         /// <summary>
+        /// Another spelling of name, as Dog Breeds uses it; ignored when name is given
+        /// </summary>
+        [JsonProperty("breed")]
+        public string Breed { get; set; }
+
+        /// <summary>
         /// Country of origin, e.g. Thailand, United Kingdom, USA
         /// </summary>
         [JsonProperty("origin")]

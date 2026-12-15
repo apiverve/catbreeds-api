@@ -47,6 +47,9 @@ namespace APIVerve.API.CatBreeds
 
     public partial class Breed
     {
+        [JsonProperty("id")]
+        public string Id { get; set; }
+
         [JsonProperty("name")]
         public string Name { get; set; }
 
@@ -100,9 +103,6 @@ namespace APIVerve.API.CatBreeds
 
         [JsonProperty("description")]
         public string Description { get; set; }
-
-        [JsonProperty("wikidataId")]
-        public string WikidataId { get; set; }
     }
 
     public partial class LifeSpan

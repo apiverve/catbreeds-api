@@ -68,6 +68,7 @@ namespace APIVerve.API.CatBreeds
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
             { "name", new ValidationRule { Type = "string", Required = false, MaxLength = 100 } },
+            { "breed", new ValidationRule { Type = "string", Required = false, MaxLength = 100 } },
             { "origin", new ValidationRule { Type = "string", Required = false, MaxLength = 60 } },
             { "size", new ValidationRule { Type = "string", Required = false } },
             { "coat", new ValidationRule { Type = "string", Required = false } },
