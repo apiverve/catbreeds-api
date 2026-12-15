@@ -16,6 +16,7 @@ async function callCatBreedsAPI() {
     // Query parameters
     const params &#x3D; new URLSearchParams({
             name: &#x27;maine coon&#x27;,
+            breed: &#x27;siamese&#x27;,
             origin: &#x27;Thailand&#x27;,
             size: &#x27;large&#x27;,
             coat: &#x27;curly&#x27;

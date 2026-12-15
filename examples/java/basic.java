@@ -15,6 +15,7 @@ public class BasicExample {
             // Query parameters
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
         parameters.put(&quot;name&quot;, &quot;maine coon&quot;);
+        parameters.put(&quot;breed&quot;, &quot;siamese&quot;);
         parameters.put(&quot;origin&quot;, &quot;Thailand&quot;);
         parameters.put(&quot;size&quot;, &quot;large&quot;);
         parameters.put(&quot;coat&quot;, &quot;curly&quot;);

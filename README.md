@@ -32,6 +32,7 @@ async function callCatBreedsAPI() {
     try {
         const params = new URLSearchParams({
             name: 'maine coon',
+            breed: 'siamese',
             origin: 'Thailand',
             size: 'large',
             coat: 'curly'
@@ -57,7 +58,7 @@ callCatBreedsAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/catbreeds?name=maine%20coon&origin=Thailand&size=large&coat=curly" \
+curl -X GET "https://api.apiverve.com/v1/catbreeds?name=maine%20coon&breed=siamese&origin=Thailand&size=large&coat=curly" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
@@ -219,6 +220,7 @@ A real response from the Cat Breeds API:
     "count": 1,
     "breeds": [
       {
+        "id": "cb_7arp4fmk",
         "name": "Maine Coon",
         "alternateNames": [
           "American longhair"
@@ -252,8 +254,7 @@ A real response from the Cat Breeds API:
         "vocalLevel": 3,
         "affectionLevel": 4,
         "hypoallergenic": false,
-        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant.",
-        "wikidataId": "Q42659"
+        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant."
       }
     ]
   }

@@ -39,6 +39,15 @@ paths:
             Breed name, alternate name or partial name, e.g. maine coon, sphynx
             or rex. Use name or at least one filter
           example: maine coon
+        - name: breed
+          in: query
+          schema:
+            type: string
+          required: false
+          description: >-
+            Another spelling of name, as Dog Breeds uses it; ignored when name
+            is given
+          example: siamese
         - name: origin
           in: query
           schema:
@@ -94,7 +103,8 @@ paths:
                   totalMatches: 1
                   count: 1
                   breeds:
-                    - name: Maine Coon
+                    - id: cb_7arp4fmk
+                      name: Maine Coon
                       alternateNames:
                         - American longhair
                       origin:
@@ -126,7 +136,6 @@ paths:
                         One of the largest domestic breeds, with a shaggy
                         water-resistant coat, tufted ears and a bushy tail,
                         known as a sociable gentle giant.
-                      wikidataId: Q42659
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':

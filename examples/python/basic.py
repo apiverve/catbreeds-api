@@ -18,7 +18,7 @@ def call_catbreeds_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;name&#x27;: &#x27;maine coon&#x27;, &#x27;origin&#x27;: &#x27;Thailand&#x27;, &#x27;size&#x27;: &#x27;large&#x27;, &#x27;coat&#x27;: &#x27;curly&#x27;}
+        params &#x3D; {&#x27;name&#x27;: &#x27;maine coon&#x27;, &#x27;breed&#x27;: &#x27;siamese&#x27;, &#x27;origin&#x27;: &#x27;Thailand&#x27;, &#x27;size&#x27;: &#x27;large&#x27;, &#x27;coat&#x27;: &#x27;curly&#x27;}
 
         headers = {
             'x-api-key': API_KEY
