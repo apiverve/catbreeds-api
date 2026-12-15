@@ -15,7 +15,7 @@ use APIVerve\Catbreeds\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['name' => 'maine coon', 'origin' => 'Thailand', 'size' => 'large', 'coat' => 'curly', 'hypoallergenic' => true]);
+ * $response = $client->execute(['name' => 'maine coon', 'breed' => 'siamese', 'origin' => 'Thailand', 'size' => 'large', 'coat' => 'curly', 'hypoallergenic' => true]);
  * print_r($response);
  * ```
  *
@@ -35,6 +35,7 @@ class Client
      */
     private const VALIDATION_RULES = [
         'name' => ['type' => 'string', 'required' => false, 'maxLength' => 100],
+        'breed' => ['type' => 'string', 'required' => false, 'maxLength' => 100],
         'origin' => ['type' => 'string', 'required' => false, 'maxLength' => 60],
         'size' => ['type' => 'string', 'required' => false],
         'coat' => ['type' => 'string', 'required' => false],

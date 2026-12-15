@@ -29,6 +29,7 @@ $client = new Client('YOUR_API_KEY');
 // Make a request
 $response = $client->execute([
     'name' => 'maine coon',
+    'breed' => 'siamese',
     'origin' => 'Thailand',
     'size' => 'large',
     'coat' => 'curly',
@@ -48,7 +49,7 @@ use APIVerve\Catbreeds\Exceptions\APIException;
 use APIVerve\Catbreeds\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['name' => 'maine coon', 'origin' => 'Thailand', 'size' => 'large', 'coat' => 'curly', 'hypoallergenic' => true]);
+    $response = $client->execute(['name' => 'maine coon', 'breed' => 'siamese', 'origin' => 'Thailand', 'size' => 'large', 'coat' => 'curly', 'hypoallergenic' => true]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
@@ -80,6 +81,7 @@ $client = new Client(
     "count": 1,
     "breeds": [
       {
+        "id": "cb_7arp4fmk",
         "name": "Maine Coon",
         "alternateNames": [
           "American longhair"
@@ -113,8 +115,7 @@ $client = new Client(
         "vocalLevel": 3,
         "affectionLevel": 4,
         "hypoallergenic": false,
-        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant.",
-        "wikidataId": "Q42659"
+        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant."
       }
     ]
   }
