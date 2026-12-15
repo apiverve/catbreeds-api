@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Catbreeds::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ name: "maine coon", origin: "Thailand", size: "large", coat: "curly", hypoallergenic: true })
+    #   response = client.execute({ name: "maine coon", breed: "siamese", origin: "Thailand", size: "large", coat: "curly", hypoallergenic: true })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/catbreeds?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'name' => { type: 'string', required: false, max_length: 100 }, 'origin' => { type: 'string', required: false, max_length: 60 }, 'size' => { type: 'string', required: false }, 'coat' => { type: 'string', required: false }, 'hypoallergenic' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'name' => { type: 'string', required: false, max_length: 100 }, 'breed' => { type: 'string', required: false, max_length: 100 }, 'origin' => { type: 'string', required: false, max_length: 60 }, 'size' => { type: 'string', required: false }, 'coat' => { type: 'string', required: false }, 'hypoallergenic' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {

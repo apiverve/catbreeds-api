@@ -37,6 +37,7 @@ client = APIVerve::Catbreeds::Client.new(api_key: "YOUR_API_KEY")
 # Make a request
 response = client.execute({
   name: "maine coon",
+  breed: "siamese",
   origin: "Thailand",
   size: "large",
   coat: "curly",
@@ -52,7 +53,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ name: "maine coon", origin: "Thailand", size: "large", coat: "curly", hypoallergenic: true })
+  response = client.execute({ name: "maine coon", breed: "siamese", origin: "Thailand", size: "large", coat: "curly", hypoallergenic: true })
   puts response["data"]
 rescue APIVerve::Catbreeds::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
@@ -84,6 +85,7 @@ client = APIVerve::Catbreeds::Client.new(
     "count": 1,
     "breeds": [
       {
+        "id": "cb_7arp4fmk",
         "name": "Maine Coon",
         "alternateNames": [
           "American longhair"
@@ -117,8 +119,7 @@ client = APIVerve::Catbreeds::Client.new(
         "vocalLevel": 3,
         "affectionLevel": 4,
         "hypoallergenic": false,
-        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant.",
-        "wikidataId": "Q42659"
+        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant."
       }
     ]
   }
