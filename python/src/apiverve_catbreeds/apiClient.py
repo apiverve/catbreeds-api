@@ -25,6 +25,7 @@ class CatbreedsAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
         "name": {"type": "string", "required": False, "maxLength": 100},
+        "breed": {"type": "string", "required": False, "maxLength": 100},
         "origin": {"type": "string", "required": False, "maxLength": 60},
         "size": {"type": "string", "required": False},
         "coat": {"type": "string", "required": False},
