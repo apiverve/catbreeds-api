@@ -32,6 +32,7 @@ declare module '@apiverve/catbreeds' {
   }
   
   interface Breed {
+      id:             null | string;
       name:           null | string;
       alternateNames: (null | string)[];
       origin:         (null | string)[];
@@ -50,7 +51,6 @@ declare module '@apiverve/catbreeds' {
       affectionLevel: number | null;
       hypoallergenic: boolean | null;
       description:    null | string;
-      wikidataID:     null | string;
   }
   
   interface LifeSpan {

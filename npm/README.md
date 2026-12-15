@@ -58,6 +58,7 @@ Using the API is simple. All you have to do is make a request. The API will retu
 ```javascript
 var query = {
   name: "maine coon",
+  breed: "siamese",
   origin: "Thailand",
   size: "large",
   coat: "curly",
@@ -82,6 +83,7 @@ You can also use promises to make requests. The API returns a promise that you c
 ```javascript
 var query = {
   name: "maine coon",
+  breed: "siamese",
   origin: "Thailand",
   size: "large",
   coat: "curly",
@@ -107,6 +109,7 @@ You can also use async/await to make requests. The API returns a promise that yo
 async function makeRequest() {
     var query = {
   name: "maine coon",
+  breed: "siamese",
   origin: "Thailand",
   size: "large",
   coat: "curly",
@@ -136,6 +139,7 @@ async function makeRequest() {
     "count": 1,
     "breeds": [
       {
+        "id": "cb_7arp4fmk",
         "name": "Maine Coon",
         "alternateNames": [
           "American longhair"
@@ -169,8 +173,7 @@ async function makeRequest() {
         "vocalLevel": 3,
         "affectionLevel": 4,
         "hypoallergenic": false,
-        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant.",
-        "wikidataId": "Q42659"
+        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant."
       }
     ]
   }

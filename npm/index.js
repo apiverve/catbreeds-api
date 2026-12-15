@@ -30,7 +30,7 @@ class catbreedsWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/catbreeds';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"name":{"type":"string","required":false,"maxLength":100},"origin":{"type":"string","required":false,"maxLength":60},"size":{"type":"string","required":false},"coat":{"type":"string","required":false},"hypoallergenic":{"type":"boolean","required":false}};
+        this.validationRules = {"name":{"type":"string","required":false,"maxLength":100},"breed":{"type":"string","required":false,"maxLength":100},"origin":{"type":"string","required":false,"maxLength":60},"size":{"type":"string","required":false},"coat":{"type":"string","required":false},"hypoallergenic":{"type":"boolean","required":false}};
     }
 
     /**

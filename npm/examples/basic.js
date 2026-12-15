@@ -16,6 +16,7 @@ const api = new catbreedsAPI({
 // Example query
 var query = {
   name: "maine coon",
+  breed: "siamese",
   origin: "Thailand",
   size: "large",
   coat: "curly",
