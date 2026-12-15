@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_catbreeds: ^1.2.7
+  apiverve_catbreeds: ^1.2.8
 ```
 
 Then run:
@@ -35,6 +35,7 @@ void main() async {
   try {
     final response = await client.execute({
       'name': 'maine coon',
+      'breed': 'siamese',
       'origin': 'Thailand',
       'size': 'large',
       'coat': 'curly',
@@ -61,6 +62,7 @@ void main() async {
     "count": 1,
     "breeds": [
       {
+        "id": "cb_7arp4fmk",
         "name": "Maine Coon",
         "alternateNames": [
           "American longhair"
@@ -94,8 +96,7 @@ void main() async {
         "vocalLevel": 3,
         "affectionLevel": 4,
         "hypoallergenic": false,
-        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant.",
-        "wikidataId": "Q42659"
+        "description": "One of the largest domestic breeds, with a shaggy water-resistant coat, tufted ears and a bushy tail, known as a sociable gentle giant."
       }
     ]
   }

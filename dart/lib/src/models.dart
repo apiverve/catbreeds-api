@@ -77,6 +77,7 @@ class CatbreedsData {
 }
 
 class CatbreedsDataBreedsItem {
+  String? id;
   String? name;
   List<String>? alternateNames;
   List<String>? origin;
@@ -95,9 +96,9 @@ class CatbreedsDataBreedsItem {
   num? affectionLevel;
   bool? hypoallergenic;
   String? description;
-  String? wikidataId;
 
   CatbreedsDataBreedsItem({
+    this.id,
     this.name,
     this.alternateNames,
     this.origin,
@@ -116,10 +117,10 @@ class CatbreedsDataBreedsItem {
     this.affectionLevel,
     this.hypoallergenic,
     this.description,
-    this.wikidataId,
   });
 
   factory CatbreedsDataBreedsItem.fromJson(Map<String, dynamic> json) => CatbreedsDataBreedsItem(
+      id: json['id'],
       name: json['name'],
       alternateNames: (json['alternateNames'] as List?)?.cast<String>(),
       origin: (json['origin'] as List?)?.cast<String>(),
@@ -138,7 +139,6 @@ class CatbreedsDataBreedsItem {
       affectionLevel: json['affectionLevel'],
       hypoallergenic: json['hypoallergenic'],
       description: json['description'],
-      wikidataId: json['wikidataId'],
     );
 }
 
@@ -174,6 +174,7 @@ class CatbreedsDataBreedsItemLifespan {
 
 class CatbreedsRequest {
   String? name;
+  String? breed;
   String? origin;
   String? size;
   String? coat;
@@ -181,6 +182,7 @@ class CatbreedsRequest {
 
   CatbreedsRequest({
     this.name,
+    this.breed,
     this.origin,
     this.size,
     this.coat,
@@ -189,6 +191,7 @@ class CatbreedsRequest {
 
   Map<String, dynamic> toJson() => {
       if (name != null) 'name': name,
+      if (breed != null) 'breed': breed,
       if (origin != null) 'origin': origin,
       if (size != null) 'size': size,
       if (coat != null) 'coat': coat,

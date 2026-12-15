@@ -50,6 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [name] - Breed name, alternate name or partial name, e.g. maine coon, sphynx or rex. Use name or at least one filter [maxLength: 100]
+/// * [breed] - Another spelling of name, as Dog Breeds uses it; ignored when name is given [maxLength: 100]
 /// * [origin] - Country of origin, e.g. Thailand, United Kingdom, USA [maxLength: 60]
 /// * [size] - Body size
 /// * [coat] - Coat type
@@ -62,6 +63,7 @@ class CatbreedsClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'name': ValidationRule(type: 'string', required: false, maxLength: 100),
+    'breed': ValidationRule(type: 'string', required: false, maxLength: 100),
     'origin': ValidationRule(type: 'string', required: false, maxLength: 60),
     'size': ValidationRule(type: 'string', required: false),
     'coat': ValidationRule(type: 'string', required: false),
